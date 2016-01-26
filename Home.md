@@ -1,0 +1,1 @@
+SoFIA is an implementation of the workflow template concept targeted specifically at annotation of biological entities. The wiki is currently in progress. If you have any comments or wish to see any more information please send me an email or start a new topic in the Google Group, workflows-on-demand (https://groups.google.com/forum/#!forum/workflows-on-demand).
