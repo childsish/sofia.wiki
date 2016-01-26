@@ -1,0 +1,1 @@
+A solution is a concrete workflow that has been resolved from the [template](Template).
